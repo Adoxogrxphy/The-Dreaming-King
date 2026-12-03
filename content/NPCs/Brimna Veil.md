@@ -1,0 +1,2 @@
+
+Encountered in the waystation as the party attempted to find refuge in [[Sorova]] after fleeing from the east. As we did not have papers she advised we could do her a favour and we would be let in, and we went off to deliver letters for her.

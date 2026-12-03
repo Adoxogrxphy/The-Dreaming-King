@@ -1,0 +1,5 @@
+
+A man we met in [[Purgatory]] before heading in the forest. He was speaking with [[Noru]] who made him cry before he threw himself off a cliff.
+
+His monologue before suicide:
+	What if this is all we are? A drifting flicker of radiance in an eternal slumber, destined to amount to nothing. What is a dream within a dream if not a fool's errand? A story that will never know its end. I know now why I have been put here, although I also realise it is due to machinations far beyond my own. I have called myself [[Figment]] in jest truly, only now the irony bites back and shows me its ugly face. Why do we climb the mountain, sail the sea or conquer new fears if it is only to satisfy the dream of something greater? Are we only made as the colour to a canvas which we will never paint? Goodbye heroes, I dream a dream where grace might shine upon my face again in all the brilliant shades of a kinder reality.

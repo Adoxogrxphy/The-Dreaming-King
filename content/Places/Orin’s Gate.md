@@ -1,0 +1,2 @@
+
+Capital of [[Orinar]].

@@ -1,0 +1,2 @@
+
+A ratfolk inventor/tinkerer found at the [[Birthing Pond]]. He is too smart for his own good. Led to [[Vykkkk]] having his real hands from [[Real Vykkkk]]. Saved us however during the fight with the [[Eligor - Air Archon|Archon]] after all went sideways and we made use of his jetpacks.

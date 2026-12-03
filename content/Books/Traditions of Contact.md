@@ -1,0 +1,9 @@
+Found in a Hillcrest Library, in crates confiscated by soldiers
+
+Subtitled "How to Contact the Other Side in a Godless World"
+
+It is known, we think, that some kind of event banished the gods in a way. Although it is common knowledge that there was once gods that roamed the land, it seems that in the collective consciousness the method of their disappearance is unknown. 
+From examining latent energies in important places of power I have surmised that there once existed a fascinating diaspora of divinities, mostly borne from the will of the people who prayed to them. I have confirmed this theory through the creation of a minute deity, created through the isolation of continuous prayer. Although it is tiny in nature, having only the power to create dust motes, it is proof that we have become separated from a once greater power that we had a symbiotic relationship with. 
+The method of their disappearance is unknown, but it seems that their power remains as we are still able to call forth upon their power. Methods of prayer are also lost, but simple dedication seems to be enough to create an effect. 
+A coalescence of latent energy seems to have pooled around the ruins of lower Sorovor, where the energies hang in the air with an unusual stillness. Much like an aurora they trace back to the Wyrdwood where much of this power is still violently active, trying to form into a more coherent persona. 
+Creating a ritual of contact seems to be the best method at making these small efforts of contact, although the other side is seemingly fractured; having lost the clarity that once made it powerful. Still, however, establishing contact seems to connect oneself to a more primal kind of magic - one that does not inflict the vitrage.

@@ -1,0 +1,2 @@
+
+Ruler of [[Thalenreach]]

@@ -1,0 +1,2 @@
+
+A teardrop found after pouring a mysterious liquid over the porcelain corpse of [[Reverend Halma Trosk|Halma Trosk]]. In the battle against [[Mungo]] it vibrated intensely and was placed on the altar in his lair after his defeat. It disappeared and activated a beacon/fire nearby.

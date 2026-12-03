@@ -1,0 +1,10 @@
+*Compiled by [[Magistrate Elrin Hale]], Year 23 of Unification
+
+[[Hillcrest]] was not built where the land was best, nor where trade was strongest or water ran deepest. It was built where the ground was already agreed. When [[Earl Olinder]]’s men set foot into [[the Bramble]], following the lands’ title being transferred to himself, they found standing stones where the site of [[Hillcrest]] now rests. [[Earl Olinder|Olinder]], a superstitious old man, believed the standing stones to be a fortuitous sign and built upon it a town that would connect [[Nocturna]] to the [[Moorsgird]].
+## The Early Years
+The early settlement struggled, as floodwater from the lower fields pooled into the hollow hill that [[Hillcrest]] is situated on. Grain rotted in their stores and livestock wandered their fields escaping to older boundaries, as though the land did not acknowledge [[Earl Olinder|Olinder]]’s new lines. The reeve at the time took matters into her own hands and decided that the land must be measured, not by guess but by line. The first surveyor laid cord between the old stones and ditches were dug that followed these lines outward, and the fields prospered.
+
+Several times, the council proposed moving the circle to clear space; however, each time such proposals have failed.
+## Unification
+Following Unification, [[Hillcrest]] came under the direct rule of the [[King Gethe Valcoran]]. This placed strain on the relationship between the people of [[the Bramble]] and the Crown, as they had largely lived undisturbed by their lord up until this point. Some of the citizens of [[Hillcrest]] left to the Northeast and never returned to [[the Bramble]], although most simply ignored the Crown and continued living their lives. When the [[Narine Concord]] was signed an emissary from [[the Bramble]] was sent to plead their case for independence, although it was not heard due to an assassination attempt on the [[Margrave Selistra|Margrave]] shortly following the [[Narine Concord|concord]]’s signing.
+
