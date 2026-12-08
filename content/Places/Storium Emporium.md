@@ -1,2 +1,2 @@
 
-Owned by [[Gon Ruggin]], located in [[Grieven's Light]].
+Owned by [[Gon Ruggin]], located in [[Grëven's Light]].

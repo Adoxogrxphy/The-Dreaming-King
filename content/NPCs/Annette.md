@@ -1,2 +1,2 @@
 
-The Keeper of the Flame in [[Grieven's Light]].
+The Keeper of the Flame in [[Grëven's Light]].

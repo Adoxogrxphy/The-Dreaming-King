@@ -14,11 +14,11 @@ I also find a letter exchange with a painter from [[South Mill Farm]]
 "I've discovered a new pigment that should transform your rugs into some kind of gateway to a new experience" - [[Orion Vaughn|O.V]]
 The letter has a smudged thumbprint, and in the thumbprint I see figures moving. 
 
-[[Dr Doctor "Doc"|Doc]] arrives, with a new "friend" [[Aoelwin]], paying to be guided through [[Grieven's Light]]. We investigate but find nothing of value in the [[Storium Emporium|Storium]]. We also check [[Guy's Disguise]] but it's cleared out, no signs of gang activity.
+[[Dr Doctor "Doc"|Doc]] arrives, with a new "friend" [[Aoelwin]], paying to be guided through [[Grëven's Light]]. We investigate but find nothing of value in the [[Storium Emporium|Storium]]. We also check [[Guy's Disguise]] but it's cleared out, no signs of gang activity.
 
-We decide to leave [[Grieven's Light]], in search of [[South Mill Farm]]. [[Frundle Wagon]] takes us on the way. The roads wind and we become lost, travelling in a circle, [[Frundle Wagon|Frundle]] suggests we make camp for the night, as the horses are becoming restless. 
+We decide to leave [[Grëven's Light]], in search of [[South Mill Farm]]. [[Frundle Wagon]] takes us on the way. The roads wind and we become lost, travelling in a circle, [[Frundle Wagon|Frundle]] suggests we make camp for the night, as the horses are becoming restless. 
 
-[[Frundle Wagon|Frundle]] walks off to look around, and we find some light nearby tents. We find people waiting outside the tents, mentioning they are lost looking for [[Grieven's Light]]. I spot with my darkvision a tower nearby in the trees. I mention this to the party and head off, scouting ahead of the lantern's light in the darkness. I find a walled off area with a tower inside, the tower with no light inside. We investigate the tower, looking through rooms. We find a painting in one with a plaque  and the name - [[Malvister Rellin]]. A note on the back of the painting says "To my father - a gift".
+[[Frundle Wagon|Frundle]] walks off to look around, and we find some light nearby tents. We find people waiting outside the tents, mentioning they are lost looking for [[Grëven's Light]]. I spot with my darkvision a tower nearby in the trees. I mention this to the party and head off, scouting ahead of the lantern's light in the darkness. I find a walled off area with a tower inside, the tower with no light inside. We investigate the tower, looking through rooms. We find a painting in one with a plaque  and the name - [[Malvister Rellin]]. A note on the back of the painting says "To my father - a gift".
 
 I recognise the name as a [[Wrent|Wrentish]] mercantile family, until the daughter of the patriarch passed away and he escaped from [[Wrent]] and disappeared. 
 

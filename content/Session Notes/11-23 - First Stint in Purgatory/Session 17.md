@@ -17,7 +17,7 @@ POV of a child swinging on a swingset in an open field next to a tree.
 The next is not a wisp projected on dust motes; it's almost ooze-like, a person (a beggar) singing in the street to a travelling bard. [[Jonnivar]].
 A soldier in a trench is reading from a book. 
 Some milling slightly rotted grain.
-A town surrounded by tents. [[Grieven's Light]] had a bell tower, which is shown in this image, seems to be.
+A town surrounded by tents. [[Grëven's Light]] had a bell tower, which is shown in this image, seems to be.
 POV of a man sitting on a cobblestone wall over a field of sheep holding a stick. More than likely a crook. Next to a singular tree. Beyond the tree is a big dark forest. Very dangerous. Mayhaps some wolves. More than likely, the types of trees in the Bramble. 
 POV from very high up, very high up. A small creek with some trees around it, a cave mouth nearby. A very tiny little silhouette of a man, carrying another tiny silhouette that suddenly seems struck by something. This is almost certainly [[Alecia]] carrying [[Vykkkk]] out of the cave. [[Vykkkk]]'s silhouette is smudged and blurred, [[Alecia]]'s is not. 
 Next ooze drops real slow, old ooze. POV of the interior of a small stone chapel, a woman sitting on the ground asleep. The POV moves closer and, from between her legs, pulls a child and leaves a stillborn. As the POV pulls back, we see what looks to be outside the chapel, seasons changing quite rapidly. Then the woman appears to wake up, unchanged. A very brief flash, and then the POV changes to a very large palace. 

@@ -24,7 +24,7 @@ Same voice from the pool of reflection painting - Looking into the sword, not on
 
 Extruding from me, decay spreads on the wagon, it affects [[Coorv Joren|Coorv]] the most, and as it spreads on his body, [[Gravis]] cuts off his leg, and he goes unconscious. The party (almost) all takes damage
 
-I attempt to try and understand, and I see what I interpret as the infinite knowledge of the universe, I see the party as young and old, and the sky is full of stalks with eyes that I saw before. I see the palace that we saw in [[Grieven's Light]], and I am immediately pulled out of the vision. I only remember that it's name is [[Decay]]. 
+I attempt to try and understand, and I see what I interpret as the infinite knowledge of the universe, I see the party as young and old, and the sky is full of stalks with eyes that I saw before. I see the palace that we saw in [[Grëven's Light]], and I am immediately pulled out of the vision. I only remember that it's name is [[Decay]]. 
 
 We no go [[Fumber]].  :(
 

@@ -20,13 +20,13 @@ I stand on a dais in the centre of three obelisks, and a nearby statue holding w
 
 We head off in the direction of where we believe [[South Mill Farm]] is (south).
 
-We ask the mayor, who had to change out of his eating robe into his regular robe, for directions. The mayor advises us not to travel at night and wait until first light for the wagon to take us. He also advises that we stop by [[Grieven's Light]] on the way.
+We ask the mayor, who had to change out of his eating robe into his regular robe, for directions. The mayor advises us not to travel at night and wait until first light for the wagon to take us. He also advises that we stop by [[Grëven's Light]] on the way.
 
 We go back to [[Merrel]]'s house to sleep in her backyard overnight, and I bring the doctor back, and take a vial of his special water from the forest and pour it on the statue of [[Reverend Halma Trosk|Halma Trosk]], and he bursts into green particles, and his spirit rises to the aether, the garden comes back to life. [[Merrel]] gives me 6gp and I get an [[Ether Teardrop]] from the spirit.
 
-We then go to the wagon and speak to the [[Frundle Wagon|wagon driver]], who will take us to [[Grieven's Light]]. I pay for the three of us. On the wagon, we meet Indiana Bones, our new party member, and make our way southwest.
+We then go to the wagon and speak to the [[Frundle Wagon|wagon driver]], who will take us to [[Grëven's Light]]. I pay for the three of us. On the wagon, we meet Indiana Bones, our new party member, and make our way southwest.
 
-In [[Grieven's Light]], we enter a shop that sells magical items, and I steal a thunderstrike scroll and discover an underground bird-fighting ring. We also found a store that was a drug front and stole 8 bricks of their drugs. Doc identifies this as tripstick, a hallucinogen that, while not illegal, is frowned upon. 
+In [[Grëven's Light]], we enter a shop that sells magical items, and I steal a thunderstrike scroll and discover an underground bird-fighting ring. We also found a store that was a drug front and stole 8 bricks of their drugs. Doc identifies this as tripstick, a hallucinogen that, while not illegal, is frowned upon. 
 
 We travel to the large lantern building in the town, and speak to [[Annette]], the keeper of the flame, who advises us that the flame has been as they describe - "lost". She says that when the lantern is not lit, it allows the dreaming and the shades to come and affect the minds of men. She says that in the past, the flame was lit to keep someone contained, and since then, it has been kept tended, and flames across [[Sorova]] were also kept lit. For 143 years, this was the case until recently, when the flame disappeared.
 

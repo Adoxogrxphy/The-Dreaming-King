@@ -2,7 +2,7 @@
 
 PARTY: [[Vykkkk]], [[Dr Doctor "Doc"|Dr Doctor "Doc"]], [[Indiana Bones]]
 
-I trail some members of the local gang from [[Guy's Disguise]] to the outskirts of [[Grieven's Light]]. They have 4 crates of tripstick that they put on a wagon and are supposedly sending to [[Sorovor]]. They say this batch has a higher chance of causing people to fall asleep for extended periods of time. 
+I trail some members of the local gang from [[Guy's Disguise]] to the outskirts of [[Grëven's Light]]. They have 4 crates of tripstick that they put on a wagon and are supposedly sending to [[Sorovor]]. They say this batch has a higher chance of causing people to fall asleep for extended periods of time. 
 
 I then return to the [[Storium Emporium]], where I wait patiently for the bird fights to begin. After a certain amount of time, I go down to the floorium with the party, ready for the birds.
 

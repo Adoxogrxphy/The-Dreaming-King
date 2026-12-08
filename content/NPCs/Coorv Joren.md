@@ -1,2 +1,2 @@
 
-A young cartwright we found after leaving [[Grieven's Light]], the party mildly kidnapped him as he was useful and we could give him a better life. Shortly after he was take by [[Decay]] and is being used as his avatar.
+A young cartwright we found after leaving [[Grëven's Light]], the party mildly kidnapped him as he was useful and we could give him a better life. Shortly after he was take by [[Decay]] and is being used as his avatar.

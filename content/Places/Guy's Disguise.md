@@ -1,3 +1,3 @@
 
-Fake shopfront for a gang in [[Grieven's Light]].
+Fake shopfront for a gang in [[Grëven's Light]].
 
