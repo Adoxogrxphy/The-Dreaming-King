@@ -24,7 +24,7 @@ Anti ward potion? Using bog water and rivers, the broken warding runes have been
 
 Infused water
 
-We travel to [[Sorrenford]] to mix some of the freak water and the bog water in a contraption that [[Mercedes Benz Kha'ar|Mercedes]] makes. Frondlike escapes, sprite forms. It dissipates. 
+We travel to [[Sorrenford]] to mix some of the [[Unknown Wyrd Water|freak water]] and the bog water in a contraption that [[Mercedes Benz Kha'ar|Mercedes]] makes. Frondlike escapes, sprite forms. It dissipates. 
 
 The ward in the experiment appears merged and reformed. Not yet recast or active.
 

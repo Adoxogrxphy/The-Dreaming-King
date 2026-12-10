@@ -1,0 +1,2 @@
+
+A web of walkways throughout [[the pillar]]. Many points are only points of ingress or egress, and are rarely both. This can be difficult to navigate, if possible at all, but can cut down travel time.

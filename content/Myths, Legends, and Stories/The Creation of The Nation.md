@@ -1,4 +1,4 @@
-T
+
 The stories of the creation of the nation differ depending on where you hear it from, but one is as follows:
 	The royal of [[Nocturna]], leaves [[Nocturna]] following the death of her child which she lost in a bargain. She throws away [[Nocturna]] and travels the world to fill her head with songs and stories that might make her forget her child. She returns and with her newfound wisdom, becomes the hand of the queen until she dies.
 

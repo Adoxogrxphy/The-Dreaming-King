@@ -17,7 +17,7 @@ I find a letter on one of the corpses bodies ([[Rumble]] - He shouted his name w
 The letter is from "The Witness Eternal" to [[Malvister Rellin|Malvister]]
 "I hope this letter finds you well, I heard tell of your exploits in resurrection, I believe I may have options of interest to you. Please don't hesitate to contact me, you know where to find me. - [[Caldrus Vaughn|C.V]]"
 
-Breath starts crystallising when I breathe out, vitrage creeps more up my arms. Vision even sharper.
+Breath starts crystallising when I breathe out, [[vitrage]] creeps more up my arms. Vision even sharper.
 
 We continue upwards, more paintings of [[Malvister Rellin|Rellin's]] daughter along the staircase. We arrive at the top of the stairs, with a pedestal in the centre of the room. The pedestal has on it a pair of children's ballet flats. 
 [[Freywold]]? [[Malvister Rellin|Rellin]] mentions this as the town we're currently in?

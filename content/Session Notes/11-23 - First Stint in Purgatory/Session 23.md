@@ -14,7 +14,7 @@
 - Am the other. The only other option. (in response to who are you) Been waiting a long time, you brought low my father, made him weak and brought to me, you will make my mother weak and bring her to me. 
 - Measure seeks to ruin the masters plans. 
 - Wants control of the dream. 
-- OMG [[EREBUS]] LORE? Punished under other names. MOM is the same person. He's here. 
+- OMG [[Erebus]] LORE? Punished under other names. MOM is the same person. He's here. 
 - We wants to tell me a truth. 
 - Figure telling me I'm nothing. 
 

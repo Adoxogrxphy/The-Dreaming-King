@@ -1,0 +1,2 @@
+
+The fabled settlement of Nocturna. Supposedly located where [[Sorovor]] stands now. The centre of the story of [[Lady Somnus]], of which most of the mysteries and stories the [[Onyx Hogs]] are chasing.

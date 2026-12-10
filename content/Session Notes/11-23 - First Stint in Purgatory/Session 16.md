@@ -12,7 +12,7 @@ My body count is now 17
 I speak to the caged nun, her name is [[Noru]]. She has a blindfold, and her mouth is sewn shut. I speak to her with the message cantrip. She tells me she can't see, but she sees me for the stretched-out person I am, red threads spanning planes. She sees "the man, the myth" that I am. I ask if there's any advice for a wanderer, she advises "Choose not to wake up", and when I free her, she turns to me and speaks telepathically - "It's a dream within a dream".
 
 [[Valrakis]]' eyes are closed. We stir in the wake of a dream. I am your future.
--Figment 
+-[[Figment]] 
 
 We continue through the [[Cloven Keep]], finding thousands of demons at a table eating. We stealth past, continuing onwards, finding a rickety staircase leading up to a cabin near a forest. We see [[Noru]] speaking to [[Figment|a man]] outside a cabin before leaving for the forest. [[Figment|The man]] cries, [[Alecia]] and [[Avorai]] approach to comfort him. [[Noru]] leaves, walking into the forest, looking back and putting her finger to her lips. [[Vykkkk]] sits at the forest entrance, seeing a silver thread continuing onwards. [[Vykkkk]] watches it as the others talk.
 

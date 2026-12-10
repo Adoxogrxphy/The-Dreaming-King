@@ -4,10 +4,10 @@ PARTY: [[Vykkkk]], [[Gravis]], [[Dr Doctor "Doc"]], [[Aoelwin]], [[Indiana Bones
 
 We begin in the room where [[Puck]] was eliminated. We procure what we believe to be the special pigment that [[Orion Vaughn|Orion]] advised us of. 
 
-Chat with [[Orion Vaughn|Orion]] and agree on the following in our painting:
+Chat with [[Orion Vaughn|Orion]] and agree on the following in our [[The Painting|painting]]:
 - Expanded Alchemist's Lab
 - Smithy
-Need the following to complete the painting:
+Need the following to complete the [[The Painting|painting]]:
 - 2 lumber
 - 3 ore
 - 6 stone
@@ -37,7 +37,7 @@ The scenery changes as we travel further west. More dense forests.
 - Someone created and imbued with [[Decay]]
 - Scholar who died at sea sailing from [[Avuruun]] to the northern coast of [[Destravos]]. The shipwreck is located a few miles off the coast of [[Destravos]], galleon carrying queens ransom. The scholar had one book that was saved. The book details in essence, the workings of magic in a different part of the world that work different to how [[Vykkkk]] uses it. And maybe just maybe if I understood better I could use that to my advantage.
 - Safety - unclear.
-- Some things are bricks, some things are clay - (Is [[Decay]] connected to magic the same way the vitrage is connected to magic)
+- Some things are bricks, some things are clay - (Is [[Decay]] connected to magic the same way the [[vitrage]] is connected to magic)
 
 [[Coffin Myth|Go in coffin at sea, coffin takes you to place, is god stabbed]]
 
@@ -177,5 +177,7 @@ Never states whether the child was ever born - In one version [[Vykkkk]] has rea
 
 [[Erebus|The Man of Midnight]] is a brick not made of clay but rather a puddle formed where there is none.
 Occasionally [[Erebus|The Man of Midnight]] is referred to as the patron of [[Nocturna]]. 
+
+Using [[Dr Doctor "Doc"|Doc]]'s [[Doc's Lantern|lantern]], the light shows circles drawn on the floor of [[Caldrus Vaughn|Caldrus]]'s, incredibly similar to those seen in [[The Measure Beneath All Things]].
 
 END BODYCOUNT: 6

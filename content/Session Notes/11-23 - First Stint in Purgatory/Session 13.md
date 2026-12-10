@@ -42,7 +42,7 @@ On the other side:
 Frostbarb - A plant that grows in the cold princes' domain in the Wyrdwood
 
 We get into position ([[Alecia]] sphincters in), and [[Vykkkk]] touches the thorned sword. Nothing happens, so he attempts to separate the sword from the knight, but the thorns repair themselves. Thinking, he attempts to reason with the thorns, pleading for them to release themselves from the knight. The thorns reform more powerfully and prop the knight up, giving him life. We then fight him.
-He is a [[Fume Knight]], the [[Knights of the Candle]] in [[the Wyrdwood]].
+He is a [[Fume Knights|Fume Knight]], the [[Knights of the Candle]] in [[the Wyrdwood]].
 Two staircases appear as we defeat him, one up and one down. We cannot go back into the previous room as it is blocked off by the wall that follows us.
 
 Into [[the wyrdwood ]]as spirits down the stairs. We cannot speak as we have no body in this plane.
