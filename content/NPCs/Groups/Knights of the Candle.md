@@ -1,2 +1,2 @@
 
-The order of the [[Fume Knights]]s in [[The Wyrdwood]].
+The order of the [[Fume Knights]] in [[The Wyrdwood]].

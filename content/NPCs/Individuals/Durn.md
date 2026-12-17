@@ -1,0 +1,2 @@
+
+A false father that the party met in [[Saint Orra's]] in the [[Boglands]]. He was falsely claiming to be [[Reverend Halma Trosk]] which tipped us off to his lies. He was sent on behalf of [[Valrakis]].

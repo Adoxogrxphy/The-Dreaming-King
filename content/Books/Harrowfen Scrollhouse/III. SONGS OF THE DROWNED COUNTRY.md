@@ -8,7 +8,6 @@ Leave one candle burning bright,
 And don't go home again.
 
 Three stones upon the water's edge,  
-Two beneath the moon.  
 Speak her name into the dark,  
 And she'll answer you too soon.
 
